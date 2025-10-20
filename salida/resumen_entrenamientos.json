@@ -1,0 +1,53 @@
+{
+    "total_registros": 340,
+    "campeones": [
+        {
+            "nombre": "Garen",
+            "veces": 25
+        },
+        {
+            "nombre": "Yasuo",
+            "veces": 27
+        },
+        {
+            "nombre": "Thresh",
+            "veces": 32
+        },
+        {
+            "nombre": "Morgana",
+            "veces": 31
+        },
+        {
+            "nombre": "Ahri",
+            "veces": 30
+        },
+        {
+            "nombre": "Ezreal",
+            "veces": 27
+        },
+        {
+            "nombre": "Lux",
+            "veces": 20
+        },
+        {
+            "nombre": "Lee Sin",
+            "veces": 36
+        },
+        {
+            "nombre": "Zed",
+            "veces": 30
+        },
+        {
+            "nombre": "Jinx",
+            "veces": 26
+        },
+        {
+            "nombre": "Vi",
+            "veces": 35
+        },
+        {
+            "nombre": "Caitlyn",
+            "veces": 21
+        }
+    ]
+}
